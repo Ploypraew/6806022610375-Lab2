@@ -31,7 +31,7 @@ export function listAvailable(items: readonly Equipment[]): Equipment[] {
  */
 export function canBorrow(items: readonly Equipment[], id: number, userId: string): boolean {
   const target = items.find((item) => item.id === id);
-  if (target === undefined) {
+  if (target === undefined) {   
     return false;
   }
   if (target.status !== "available") {
